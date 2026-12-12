@@ -9,7 +9,7 @@ const PRODUCTS_DATA = [
         price: 18000,
         rating: 4.9,
         sold: '3.4rb',
-        image: 'https://media.discordapp.net/attachments/1304378728922615894/1568624917052915763/Gemini_Generated_Image_ogc409ogc409ogc4-removebg-preview.png?ex=6af07f4b&is=6aef2dcb&hm=4ceed2fc8b64c8d7505e2b44cf5d1acae6124375c0bc3b39e4d86627bacaa7bb&=&format=webp&quality=lossless',
+        image: 'assets/img/keychain1.png',
         desc: 'Custom keychain karakter anime, chibi, OC (Original Character), maupun foto ilustrasi sesuai request. Dipotong laser presisi mengikuti bentuk karakter.',
         sizes: [
             { label: '5 x 5 cm (Standard)', extraPrice: 0 },
@@ -26,7 +26,7 @@ const PRODUCTS_DATA = [
         price: 15000,
         rating: 4.9,
         sold: '4.2rb',
-        image: 'https://media.discordapp.net/attachments/1304378728922615894/1568624917052915763/Gemini_Generated_Image_ogc409ogc409ogc4-removebg-preview.png?ex=6af07f4b&is=6aef2dcb&hm=4ceed2fc8b64c8d7505e2b44cf5d1acae6124375c0bc3b39e4d86627bacaa7bb&=&format=webp&quality=lossless',
+        image: 'assets/img/keychain4.png',
         desc: 'Gantungan kunci akrilik custom nama dengan pilihan font estetik, warna latar transparan/neon, dan aksesori kait ring sesuai selera.',
         sizes: [
             { label: '4 x 4 cm (Standard)', extraPrice: 0 },
@@ -43,7 +43,7 @@ const PRODUCTS_DATA = [
         price: 35000,
         rating: 5.0,
         sold: '1.5rb',
-        image: 'https://media.discordapp.net/attachments/1304378728922615894/1568803416627613867/e04ce348-73a5-4d5c-ac9f-683c43fd6edb.webp?ex=6af12589&is=6aefd409&hm=826d659eb3789d4c0b3d6445f8191e643c17f06799598a37d77a45032e796b87&=&format=webp',
+        image: 'assets/img/keychain3.png',
         desc: 'Paket koleksi isi 3 pcs keychain karakter anime populer (Naruto, Jujutsu Kaisen, Demon Slayer, One Piece, atau mix karakter pilihanmu).',
         sizes: [
             { label: 'Isi 3 Pcs (Ukuran 5 cm)', extraPrice: 0 },
@@ -59,7 +59,7 @@ const PRODUCTS_DATA = [
         price: 25000,
         rating: 4.9,
         sold: '2.1rb',
-        image: 'https://media.discordapp.net/attachments/1304378728922615894/1568798040981119036/765dbb01-ccb6-4864-8f94-6935d6c82c62-removebg-preview.png?ex=6af12087&is=6aefcf07&hm=c25401462d96a30cd511d4dbe417ec2515dec8f331c95e1127727473a1cfaa2d&=&format=webp&quality=lossless',
+        image: 'assets/img/keychain2.png',
         desc: 'Paket hemat isi 2 pcs keychain akrilik custom berpasangan untuk kado anniversary, sahabat, atau pasangan karakter favorit. Desain saling melengkapi.',
         sizes: [
             { label: '2 Pcs - 4 x 4 cm (Standard)', extraPrice: 0 },
